@@ -3,7 +3,8 @@
     "name": "Brightpath Live Academy",
     "description": "Expert tutors teaching free, live, practical lectures. We help great teachers reach learners worldwide, one clear and engaging lesson at a time.",
     "url": "https://kindgrandmother.github.io/Brightpath-Live-Academy/",
-    "telureo_url": "https://telureo.com/agencies/brightpath-live-academy"
+    "telureo_url": "https://telureo.com/agencies/brightpath-live-academy",
+    "hero_image": "assets/img/hero-banner.jpg"
   },
   "tutors": [
     {
@@ -19,7 +20,9 @@
         "I don't believe in selling dreams or promising unrealistic results. I believe in teaching people how the markets actually work, what it takes to trade professionally and the strategy I used to make it all happen."
       ],
       "linkedin": "https://www.linkedin.com/in/chris-eke-426485453",
-      "telureo_url": "https://telureo.com/tutors/49a74ce0-c2c0-4739-a527-d0a341a048a7"
+      "telureo_url": "https://telureo.com/tutors/49a74ce0-c2c0-4739-a527-d0a341a048a7",
+      "photo": "assets/img/chris-eke.jpg",
+      "quote": "I don't believe in selling dreams or promising unrealistic results. I believe in teaching people how the markets actually work."
     }
   ],
   "lectures": [
@@ -37,7 +40,8 @@
       "description": "Learn exactly what I'm looking for when finding and taking the best trades.",
       "youtube_id": "JsDWl3wp2os",
       "telureo_url": "https://telureo.com/lectures/5b33f2d0-aef1-4682-a7e4-18bfde6e75c5",
-      "disclaimer": "This lecture is for education only and is not financial advice. Trading forex and gold carries a high risk of loss."
+      "disclaimer": "This lecture is for education only and is not financial advice. Trading forex and gold carries a high risk of loss.",
+      "cover": "assets/img/lecture-forex-gold.jpg"
     }
   ]
 }
