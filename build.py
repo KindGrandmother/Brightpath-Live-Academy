@@ -292,9 +292,12 @@ def build_lectures() -> None:
 
     for l in LECTURES:
         t = TUTORS[l["tutor"]]
-        video = (f'<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/{l["youtube_id"]}" '
-                 f'title="{E(l["title"])}" loading="lazy" allow="accelerometer; autoplay; clipboard-write; '
-                 f'encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div>'
+        # Telureo turns off playback on other websites, so the recording opens on YouTube instead of in a player.
+        label = "Watch the recording on YouTube" if l["status"] == "ended" else "Watch on YouTube"
+        video = (f'<a class="video poster" href="https://www.youtube.com/watch?v={l["youtube_id"]}" {EXT}>'
+                 f'<img class="mark" src="../../assets/logo.png" alt="" width="72" height="72">'
+                 f'<span class="play" aria-hidden="true"></span><span class="label">{label} ↗</span>'
+                 f'<span class="ch">{E(l["channel"])}</span></a>'
                  if l.get("youtube_id") else "")
         watch = (f'<a class="btn btn-gold" href="https://www.youtube.com/watch?v={l["youtube_id"]}" {EXT}>'
                  f'{"Watch the recording" if l["status"] == "ended" else "Watch on YouTube"}</a>'

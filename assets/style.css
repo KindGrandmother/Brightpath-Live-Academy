@@ -218,3 +218,11 @@ dl.facts-list dd { margin: 0; font-weight: 600; color: var(--navy); }
   background: radial-gradient(circle at 50% 30%, #0b3a78 0%, var(--navy) 70%); color: #fff; font-weight: 700; letter-spacing: .02em; }
 .lcard .cover img { width: 64px; height: 64px; border-radius: 14px; background: var(--cream); padding: 6px; }
 .lcard .cover span { font-size: 14px; color: var(--gold); text-transform: uppercase; letter-spacing: .08em; }
+.video.poster { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 14px; text-decoration: none;
+  background: radial-gradient(circle at 50% 35%, #0b3a78 0%, var(--navy) 72%); color: #fff; }
+.video.poster .mark { position: absolute; top: 18px; left: 18px; width: 48px; height: 48px; border-radius: 12px; background: var(--cream); padding: 5px; }
+.video.poster .play { width: 84px; height: 84px; border-radius: 50%; background: var(--gold); position: relative; transition: transform .15s ease; }
+.video.poster .play::after { content: ""; position: absolute; left: 34px; top: 26px; border-style: solid; border-width: 16px 0 16px 26px; border-color: transparent transparent transparent var(--navy); }
+.video.poster:hover .play { transform: scale(1.06); }
+.video.poster .label { font-weight: 750; font-size: 18px; }
+.video.poster .ch { font-size: 13px; color: var(--gold); text-transform: uppercase; letter-spacing: .08em; font-weight: 700; }
